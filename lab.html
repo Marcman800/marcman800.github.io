@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lab — tools I build — Marc Appolis</title>
+  <meta name="description" content="Side projects where design meets code: Forma Booth Studio, a 3D exhibition booth configurator, and a data-sheet platform for catalogue production.">
+  <link rel="canonical" href="https://marcman800.github.io/lab.html">
+  <meta property="og:title" content="Lab — tools I build — Marc Appolis">
+  <meta property="og:image" content="https://marcman800.github.io/assets/img/booth-editor.webp">
+  <meta name="theme-color" content="#0B1F45">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/img/logo-96.png" alt="" width="44" height="44"><span>Marc Appolis</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="./#work">Work</a>
+      <a href="lab.html" aria-current="page">Lab</a>
+      <a href="./#about">About</a>
+      <a class="pill" href="#contact">Available for freelance</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="grid-bg rule" style="border-bottom: 1px solid var(--line)">
+    <div class="wrap project-hero">
+      <p class="eyebrow accent">The Lab — tools I build</p>
+      <h1 class="display" style="max-width: 11ch">I design the tools too.</h1>
+      <p class="lede">Side projects where design meets code. I set the product direction and design the interface, then build with AI coding assistants — always aimed at making creative work faster.</p>
+    </div>
+  </section>
+
+  <!-- Booth -->
+  <section id="booth" class="section">
+    <div class="wrap stack" style="--gap: 48px">
+      <div class="section-head" style="margin: 0; align-items: flex-end">
+        <div class="stack" style="--gap: 16px; max-width: 760px">
+          <span class="eyebrow accent">01 — Forma Booth Studio</span>
+          <h2 class="h2">Build your next impression.</h2>
+          <p class="lede muted" style="max-width: 60ch">A 3D editor for exhibition booths: set real dimensions, drop artwork onto wall panels, furnish the space, then export a branded concept PDF or a 360° video and share it for review.</p>
+        </div>
+        <a class="btn btn--navy" href="https://github.com/Marcman800/3d-booth-configurator">View the code on GitHub</a>
+      </div>
+
+      <figure class="shot">
+        <div class="frame" style="border: 1px solid var(--line)"><img src="assets/img/booth-editor.webp" alt="Forma Booth Studio editor showing a 4 by 3 metre booth with green artwork panels, a table and chair in an exhibition hall" width="2000" height="1250"></div>
+        <figcaption>The editor with the built-in sample booth: size controls, a 3D view with a scene toolbar, and live footprint and print-area stats.</figcaption>
+      </figure>
+
+      <dl class="meta" style="margin: 0">
+        <div><dt>My role</dt><dd>Product idea, interface design, directing and reviewing an AI-assisted build</dd></div>
+        <div><dt>Built with</dt><dd>JavaScript · Three.js · jsPDF · Node · Electron</dd></div>
+        <div><dt>AI tools</dt><dd>OpenAI Codex / ChatGPT · Claude Code</dd></div>
+        <div><dt>Status</dt><dd>Experimental local prototype, 2026</dd></div>
+      </dl>
+
+      <div class="cards">
+        <div class="card"><h3 style="margin: 0">Real-world sizes</h3><p>Millimetre dimensions; each panel shows its frame, visible print area and cut size.</p></div>
+        <div class="card"><h3 style="margin: 0">Artwork &amp; furniture</h3><p>Artwork per panel, plus podiums, banners, plinths and TVs from a searchable library.</p></div>
+        <div class="card"><h3 style="margin: 0">Proposals &amp; video</h3><p>Branded concept PDFs with a print spec appendix, and 360° orbit videos.</p></div>
+        <div class="card"><h3 style="margin: 0">Review &amp; approval</h3><p>Freeze a version, then collect comments, change requests and approvals.</p></div>
+      </div>
+
+      <div class="split" style="align-items: flex-start">
+        <figure class="shot media"><div class="frame" style="border: 1px solid var(--line)"><img src="assets/img/booth-artwork.webp" alt="Artwork tab with a to-scale wall strip and panel settings showing frame, visible and cut sizes" width="1800" height="1125" loading="lazy"></div><figcaption>Artwork: a to-scale wall strip — click a panel to edit it.</figcaption></figure>
+        <figure class="shot" style="flex: 1 1 220px; max-width: 300px"><div class="frame" style="border-radius: 26px; border: 1px solid var(--line)"><img src="assets/img/booth-phone.webp" alt="Phone layout with the 3D view above and a bottom sheet for panel settings" width="360" height="780" loading="lazy"></div><figcaption>On a phone, settings become a bottom sheet.</figcaption></figure>
+      </div>
+
+      <div class="decision">
+        <div class="text stack" style="--gap: 18px">
+          <span class="eyebrow" style="color: var(--coral-soft)">Design decision</span>
+          <h3 class="h2">13 buttons → 2 menus.</h3>
+          <p style="color: var(--on-navy)">The first version crammed thirteen buttons into the header. The redesign groups them into a <strong>Project</strong> menu and one <strong>Share &amp; export</strong> menu, moves scene controls onto the 3D view and turns the sidebar into three steps: Space, Artwork, Furnish.</p>
+        </div>
+        <div class="media"><img src="assets/img/booth-menu.webp" alt="The Share and export menu: concept PDF, branded proposal, video and screenshots, share for review, copy preview link" width="1068" height="800" loading="lazy"></div>
+      </div>
+      <p class="small">Built iteratively with AI coding assistants for implementation, debugging and tests. An experimental local prototype — not a production service or a validated print-production tool.</p>
+    </div>
+  </section>
+
+  <!-- Data sheets -->
+  <section id="datasheets" class="section grid-bg rule" style="border-bottom: 1px solid var(--line)">
+    <div class="wrap stack" style="--gap: 40px">
+      <div class="stack" style="--gap: 16px; max-width: 760px">
+        <span class="eyebrow accent">02 — Data Sheet Platform · private work tool</span>
+        <h2 class="h2">From supplier PDF to finished sheet.</h2>
+        <p class="lede muted" style="max-width: 60ch">A local web app for product data sheets: a searchable library, step-by-step drafts, review and approval, and one-click PDF or PowerPoint packs. It’s the tool behind my <a href="catalogues.html">catalogue workflow</a>.</p>
+      </div>
+      <ol class="flow" aria-label="How a data sheet is made">
+        <li><strong>Supplier PDF</strong><span>Upload the supplier’s spec sheet.</span></li>
+        <li class="hot"><strong>Local AI suggestions</strong><span>A model on the same computer suggests field values, with page quotes to check.</span></li>
+        <li><strong>Draft &amp; check</strong><span>Crop source images, run spec checks.</span></li>
+        <li><strong>Review &amp; approve</strong><span>Roles, revision history, versioned files.</span></li>
+        <li class="out"><strong>PDF &amp; PowerPoint</strong><span>Selections become ready-to-send packs.</span></li>
+      </ol>
+      <p class="small">Python · SQLite · Node · Playwright · Ollama. The AI runs locally, so supplier PDFs aren’t sent to a hosted AI service. Code and data are private.</p>
+    </div>
+  </section>
+
+  <section class="section--tight">
+    <div class="wrap">
+      <a class="lab-teaser" href="https://github.com/Marcman800" style="background: var(--navy); color: var(--paper); border: 0">
+        <div class="stack" style="--gap: 12px"><span class="eyebrow" style="color: var(--coral-soft)">GitHub</span><span class="h2" style="font-size: clamp(30px, 3.6vw, 48px)">github.com/Marcman800 <span class="arrow">→</span></span></div>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer id="contact" class="end">
+  <div class="wrap">
+    <span class="eyebrow">Need a tool built around your workflow?</span>
+    <a class="big" href="mailto:marc.appolis@gmail.com">Let’s talk.</a>
+    <div class="foot"><a class="btn btn--light" href="./#work">See the design work</a><span>© 2026 Marc Appolis · Cape Town, South Africa</span></div>
+  </div>
+</footer>
+</body>
+</html>
