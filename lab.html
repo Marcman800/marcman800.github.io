@@ -94,6 +94,10 @@
         <h2 class="h2">From supplier PDF to finished sheet.</h2>
         <p class="lede muted" style="max-width: 60ch">A local web app for product data sheets: a searchable library, step-by-step drafts, review and approval, and one-click PDF or PowerPoint packs. It’s the tool behind my <a href="catalogues.html">catalogue workflow</a>.</p>
       </div>
+      <figure class="shot">
+        <div class="frame" style="border: 1px solid var(--line)"><img src="assets/img/datasheet-library.webp" alt="Data sheet library with filters, product cards and a project panel with PDF and PowerPoint export" width="2000" height="1250" loading="lazy"></div>
+        <figcaption>The library: search and filter finished sheets, add fittings to a project, export the pack.</figcaption>
+      </figure>
       <ol class="flow" aria-label="How a data sheet is made">
         <li><strong>Supplier PDF</strong><span>Upload the supplier’s spec sheet.</span></li>
         <li class="hot"><strong>Local AI suggestions</strong><span>A model on the same computer suggests field values, with page quotes to check.</span></li>
@@ -101,7 +105,11 @@
         <li><strong>Review &amp; approve</strong><span>Roles, revision history, versioned files.</span></li>
         <li class="out"><strong>PDF &amp; PowerPoint</strong><span>Selections become ready-to-send packs.</span></li>
       </ol>
-      <p class="small">Python · SQLite · Node · Playwright · Ollama. The AI runs locally, so supplier PDFs aren’t sent to a hosted AI service. Code and data are private.</p>
+      <figure class="shot" style="max-width: 900px">
+        <div class="frame" style="border: 1px solid var(--line)"><img src="assets/img/datasheet-build.webp" alt="Build data sheet wizard: five steps, starting with uploading the supplier PDF and product images" width="1400" height="754" loading="lazy"></div>
+        <figcaption>Building a sheet: five steps, from the supplier’s files to a draft ready for review.</figcaption>
+      </figure>
+      <p class="small">Python · SQLite · Node · Playwright · Ollama. The AI runs locally, so supplier PDFs aren’t sent to a hosted AI service. Screenshots use fictional sample products; real code and data stay private.</p>
     </div>
   </section>
 
