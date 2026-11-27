@@ -12,7 +12,6 @@ catalogues.html       Case study — Lights by Linea catalogues
 fancam.html           Case study — Fancam
 campaigns.html        Lights by Linea campaigns
 earlier-work.html     Methuselah and the robot character
-invitations.html      Event invitations
 lab.html              Tools I build
 assets/css/style.css  All styles
 assets/img/           Images (WebP) and animated loaders (GIF)
