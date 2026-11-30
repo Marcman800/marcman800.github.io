@@ -8,9 +8,9 @@ Plain HTML and CSS, no build step. Hosted on GitHub Pages: pushing to `main` upd
 
 ```
 index.html            Homepage
-catalogues.html       Case study — Lights by Linea catalogues
+catalogues.html       Case study — lighting catalogues
 fancam.html           Case study — Fancam
-campaigns.html        Lights by Linea campaigns
+campaigns.html        Lighting brand campaigns
 earlier-work.html     Methuselah and the robot character
 lab.html              Tools I build
 assets/css/style.css  All styles
