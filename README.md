@@ -11,7 +11,7 @@ index.html            Homepage
 catalogues.html       Case study — lighting catalogues
 fancam.html           Case study — Fancam
 campaigns.html        Lighting brand campaigns
-earlier-work.html     Methuselah and the robot character
+earlier-work.html     Illustration & 3D: Methuselah, robots, poster, church
 lab.html              Tools I build
 assets/css/style.css  All styles
 assets/img/           Images (WebP) and animated loaders (GIF)

@@ -214,6 +214,7 @@ a:hover .arrow { transform: translateX(6px); }
 .shot { margin: 0; }
 .shot .frame { border-radius: 16px; overflow: hidden; background: #fff; box-shadow: 0 24px 60px -32px rgba(11, 31, 69, .5); }
 .shot .frame img { width: 100%; }
+.shot .frame video { width: 100%; height: auto; display: block; }
 .shot figcaption { margin-top: 14px; font-size: 14.5px; color: var(--muted); }
 .page-dark .shot figcaption, .dark .shot figcaption { color: #A9B3CB; }
 .frame--fill img { height: 100%; object-fit: cover; }
