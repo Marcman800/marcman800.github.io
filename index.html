@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <script>document.documentElement.classList.add('js')</script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Marc Appolis, graphic designer in Cape Town</title>
   <meta name="description" content="Marc Appolis is a Cape Town graphic and digital designer with 10+ years in print, web, motion and AI-assisted creative workflows. Available for freelance.">
@@ -19,7 +20,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/lenis@1.3.11/dist/lenis.css">
   <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="preload" href="assets/img/mm-mandala-white.svg" as="image">
+  <script src="https://unpkg.com/lenis@1.3.11/dist/lenis.min.js" defer></script>
+  <script src="assets/js/home.js" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -39,7 +44,7 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="masthead">
+<header class="masthead masthead--over">
   <div class="container">
     <a class="wordmark" href="./" aria-label="Marc Appolis, home"><img src="assets/img/mm-icon.svg" alt="" width="40" height="40">Marc Appolis</a>
     <nav class="nav" aria-label="Main">
@@ -52,21 +57,29 @@
 </header>
 
 <main id="main">
-  <section class="field">
-    <div class="container ledge">
-      <div class="ledge-pic">
-        <figure><img src="assets/img/cat-ceiling.webp" alt="Lighting catalogue spread with product grids and a context photo" width="1800" height="1280" fetchpriority="high"></figure>
-        <figure><img src="assets/img/fancam-acc.webp" alt="ACC Tournament Fancam experience on laptop and phone" width="1800" height="1350"></figure>
-        <figure><img src="assets/img/meth-hero.webp" alt="Methuselah illustration: a giant robot overgrown with trees" width="1200" height="849"></figure>
-      </div>
-      <div class="ledge-foot">
-        <h1>I design the work, then the tools.</h1>
-        <div>
+  <section class="dive field" aria-labelledby="hero-head">
+    <div class="dive-pin">
+      <img class="dive-mark" src="assets/img/mm-mandala-white.svg" alt="" width="683" height="683" aria-hidden="true">
+      <figure class="dive-eye" aria-hidden="true"><img src="assets/img/cat-covers.webp" alt="" width="2000" height="965" fetchpriority="high"></figure>
+      <div class="dive-copy">
+        <div class="container">
+          <p class="kicker">Graphic &amp; digital designer · Cape Town · <span data-clock>SAST</span></p>
+          <h1 id="hero-head">I design the work, then the tools.</h1>
           <p class="lead">10+ years of catalogues, campaigns, motion and web, from Cape Town.</p>
           <div class="actions">
             <a class="btn" href="#work">See the work</a>
             <a class="btn btn--quiet" href="assets/Marc-Appolis-CV.pdf" download>Download CV</a>
           </div>
+        </div>
+      </div>
+      <p class="dive-hint" aria-hidden="true">Scroll into the eye ↓</p>
+      <div class="dive-cap">
+        <div class="container">
+          <a class="card" href="catalogues.html" style="text-decoration:none">
+            <p>01 · Print, editorial, automation · 2024 to present</p>
+            <h2>Lighting catalogue system</h2>
+            <span class="text-link">Read the case study</span>
+          </a>
         </div>
       </div>
     </div>
@@ -79,28 +92,28 @@
         <a class="text-link" href="https://www.behance.net/marcappolis">More on Behance</a>
       </div>
       <ul class="work">
-        <li class="work-item">
+        <li class="work-item" data-reveal>
           <a href="catalogues.html">
-            <figure><img src="assets/img/cat-covers.webp" alt="The three catalogue covers: Commercial and Architectural, Developments, and Retail" width="2000" height="965" loading="lazy"></figure>
+            <figure><img src="assets/img/cat-ceiling.webp" alt="Lighting catalogue spread with product grids and a context photo" width="1800" height="1280" loading="lazy"></figure>
             <h3>Lighting catalogue system</h3>
           </a>
           <dl><dt>Discipline</dt><dd>Print, editorial, automation</dd><dt>Years</dt><dd>2024 to present</dd></dl>
         </li>
-        <li class="work-item">
+        <li class="work-item" data-reveal>
           <a href="fancam.html">
             <figure><img src="assets/img/fancam-watershed.webp" alt="Watershed festival Fancam experience on laptop and phone" width="1400" height="933" loading="lazy"></figure>
             <h3>Fancam, eight years of game-day design</h3>
           </a>
           <dl><dt>Discipline</dt><dd>Sports, digital, motion</dd><dt>Years</dt><dd>2016 to 2024</dd></dl>
         </li>
-        <li class="work-item">
+        <li class="work-item" data-reveal>
           <a href="campaigns.html">
             <figure><img src="assets/img/ads-blackfriday.webp" alt="Lighting brand Black Friday poster" width="800" height="1121" loading="lazy" style="object-position: 50% 30%"></figure>
             <h3>Lighting brand campaigns</h3>
           </a>
           <dl><dt>Discipline</dt><dd>Advertising, retail</dd><dt>Years</dt><dd>2024 to present</dd></dl>
         </li>
-        <li class="work-item">
+        <li class="work-item" data-reveal>
           <a href="earlier-work.html">
             <figure><img src="assets/img/meth-cover.webp" alt="Methuselah graphic novel cover" width="849" height="1200" loading="lazy" style="object-position: 50% 35%"></figure>
             <h3>Illustration &amp; 3D</h3>
@@ -118,10 +131,10 @@
         <p class="lead">Good design, then a better way to make it. Every project should make the next one easier.</p>
       </div>
       <ol class="rows">
-        <li><h3>Brief</h3><p>Get clear on the audience, the message and where it has to live: print, screen or both.</p></li>
-        <li><h3>Sketch &amp; options</h3><p>Rough ideas first, then two or three directions with the reasoning behind each.</p></li>
-        <li><h3>Design &amp; deliver</h3><p>Polished, on-brand files for every format, checked and ready to print, post or publish.</p></li>
-        <li><h3>Automate</h3><p>Templates, scripts and AI-assisted tools that take the repetitive work out of the next round.</p></li>
+        <li data-reveal><h3>Brief</h3><p>Get clear on the audience, the message and where it has to live: print, screen or both.</p></li>
+        <li data-reveal><h3>Sketch &amp; options</h3><p>Rough ideas first, then two or three directions with the reasoning behind each.</p></li>
+        <li data-reveal><h3>Design &amp; deliver</h3><p>Polished, on-brand files for every format, checked and ready to print, post or publish.</p></li>
+        <li data-reveal><h3>Automate</h3><p>Templates, scripts and AI-assisted tools that take the repetitive work out of the next round.</p></li>
       </ol>
     </div>
   </section>
@@ -164,12 +177,17 @@
 
 <footer id="contact" class="field close">
   <div class="container">
-    <a class="big" href="mailto:marc.appolis@gmail.com">Let’s make something.</a>
-    <p class="lead">Open to freelance and full-time work.</p>
-    <div class="actions">
-      <a class="btn btn--quiet" href="mailto:marc.appolis@gmail.com">marc.appolis@gmail.com</a>
-      <a class="btn btn--quiet" href="https://www.behance.net/marcappolis">Behance</a>
-      <a class="btn btn--quiet" href="https://github.com/Marcman800">GitHub</a>
+    <div class="close-art">
+      <div>
+        <a class="big" href="mailto:marc.appolis@gmail.com">Let’s make something.</a>
+        <p class="lead">Open to freelance and full-time work.</p>
+        <div class="actions">
+          <a class="btn btn--quiet" href="mailto:marc.appolis@gmail.com">marc.appolis@gmail.com</a>
+          <a class="btn btn--quiet" href="https://www.behance.net/marcappolis">Behance</a>
+          <a class="btn btn--quiet" href="https://github.com/Marcman800">GitHub</a>
+        </div>
+      </div>
+      <img src="assets/img/artwork-oracle.webp" alt="Oracle, a linocut-style illustration of a winged mechanical face, by Marc Appolis" width="960" height="960" loading="lazy">
     </div>
     <div class="sign"><span>Marc Appolis, Cape Town, South Africa. © 2026</span><a href="#main">Back to top</a></div>
   </div>
