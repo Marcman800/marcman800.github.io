@@ -61,15 +61,6 @@ a:hover { color: var(--color-link); }
 .nav .nav-action { padding: 0 var(--space-md); border: 1px solid var(--color-field-link); border-radius: var(--radius-pill); }
 .nav .nav-action:hover { background: var(--color-field-2); color: var(--color-on-field); }
 
-/* ---------- Home hero: Ledge ---------- */
-.ledge { display: flex; flex-direction: column; justify-content: flex-end; gap: var(--space-xl); min-height: calc(100dvh - 72px); padding-block: var(--space-xl) var(--space-2xl); }
-.ledge-pic { flex: 1 1 0; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 4fr) minmax(0, 3fr); gap: var(--space-sm); min-height: 240px; max-height: 560px; }
-.ledge-pic figure { position: relative; margin: 0; border-radius: var(--radius-card); overflow: hidden; background: var(--color-field-2); }
-.ledge-pic img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-.ledge-foot { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-lg) var(--space-3xl); align-items: end; }
-.ledge-foot h1 { max-width: 14ch; font-size: clamp(2.75rem, 4.2vw + 0.75rem, 5.25rem); line-height: 1; }
-.ledge-foot .lead { margin-bottom: var(--space-lg); }
-
 /* ---------- Work catalogue ---------- */
 .work { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-2xl) var(--gap-columns); margin: 0; padding: 0; list-style: none; }
 .work-item a { display: block; text-decoration: none; }
@@ -156,10 +147,8 @@ a:hover { color: var(--color-link); }
 
 /* ---------- Narrow screens ---------- */
 @media (max-width: 60rem) {
-  .head, .ledge-foot, .rows-wrap, .split, .split--rev, .lead-shot, .decision, .pair { grid-template-columns: minmax(0, 1fr); }
+  .head, .rows-wrap, .split, .split--rev, .lead-shot, .decision, .pair { grid-template-columns: minmax(0, 1fr); }
   .head > :not(h2) { grid-column: 1; }
-  .ledge { min-height: 0; }
-  .ledge-pic { flex: none; height: clamp(220px, 50vw, 380px); min-height: 0; }
   .rows li { grid-template-columns: minmax(0, 1fr); }
   .trio, .posters, .loaders { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -171,3 +160,38 @@ a:hover { color: var(--color-link); }
   .masthead .container { padding-block: var(--space-xs); }
   .nav { gap: 0 var(--space-md); }
 }
+
+/* ---------- Home: the dive ----------
+ * Scrolling turns the MarcMan800 mandala and flies the camera into its eye; the pupil opens onto the work.
+ * Every beat is written by assets/js/home.js from scroll progress. Without JS the stage is one still screen. */
+.masthead--over { position: absolute; inset: 0 0 auto; background: transparent; border-bottom: 0; }
+.dive { position: relative; background: var(--color-field); color: var(--color-on-field); --color-focus: var(--color-field-link); }
+.js .dive { height: 420svh; }
+.dive-pin { position: sticky; top: 0; height: 100svh; overflow: hidden; }
+.dive-mark { position: absolute; top: 50%; right: 6vw; width: min(82svh, 50vw); translate: 0 -50%; transform-origin: 50.3% 49.4%; pointer-events: none; }
+.js .dive-mark { top: 0; right: auto; left: 0; translate: none; }
+.dive-eye { position: absolute; inset: 0; margin: 0; clip-path: circle(0 at 50% 50%); }
+.dive-eye { background: #fff; }
+.dive-eye img { width: 100%; height: 100%; object-fit: contain; }
+.dive-copy { position: absolute; inset: auto 0 0; padding-block: 0 var(--space-2xl); }
+.dive-copy h1 { max-width: 12ch; font-size: clamp(2.75rem, 4.2vw + 0.75rem, 5.25rem); line-height: 1; }
+.dive-copy .lead { margin-block: var(--space-lg); max-width: 34ch; }
+.kicker { text-wrap: balance; margin-bottom: var(--space-lg); font-size: var(--text-sm); letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-field-link); font-variant-numeric: tabular-nums; }
+.dive-cap { position: absolute; inset: auto 0 0; padding-block: 0 var(--space-2xl); opacity: 0; pointer-events: none; }
+.dive-cap.is-on { pointer-events: auto; }
+.dive-cap .card { display: inline-grid; gap: var(--space-xs); max-width: 30rem; padding: var(--space-lg) var(--space-xl); border-radius: 28px; background: var(--color-field); }
+.dive-cap .card p { color: var(--color-on-field-2); font-size: var(--text-sm); }
+.dive-cap .card h2 { font-size: var(--text-2xl); }
+.dive-cap .text-link { justify-self: start; margin-top: var(--space-xs); }
+.dive-hint { position: absolute; right: var(--gutter); bottom: var(--space-2xl); font-size: var(--text-sm); color: var(--color-on-field-2); }
+.js [data-reveal] { opacity: 0; transform: translate3d(0, 24px, 0); transition: opacity 0.8s var(--ease-out), transform 0.8s var(--ease-out); transition-delay: calc(var(--i, 0) * 70ms); }
+.js [data-reveal].is-in { opacity: 1; transform: none; }
+.close-art { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-2xl) var(--gap-columns); align-items: center; }
+.close-art img { width: 100%; max-width: 440px; justify-self: end; border-radius: var(--radius-card); }
+@media (max-aspect-ratio: 11/10) {
+  .dive-mark { top: 15svh; right: 50%; width: min(88vw, 50svh); translate: 50% 0; }
+  .dive-hint { display: none; }
+  .dive-eye img { object-fit: cover; }
+}
+@media (max-width: 60rem) { .close-art { grid-template-columns: minmax(0, 1fr); } .close-art img { justify-self: start; max-width: 320px; } }
+@media (prefers-reduced-motion: reduce) { .js [data-reveal] { opacity: 1; transform: none; transition: none; } }
