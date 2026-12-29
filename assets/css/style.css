@@ -66,6 +66,8 @@ a:hover { color: var(--color-link); }
 .work-item a { display: block; text-decoration: none; }
 .work-item figure { margin: 0; aspect-ratio: 3 / 2; border-radius: var(--radius-card); overflow: hidden; background: var(--color-paper-2); }
 .work-item img { width: 100%; height: 100%; object-fit: cover; outline: 1px solid color-mix(in oklab, var(--color-ink) 8%, transparent); outline-offset: -1px; }
+.work-item--wide { grid-column: 1 / -1; }
+.work-item--wide figure { aspect-ratio: 3 / 1; }
 .work-item h3 { margin-top: var(--space-lg); transition: color var(--dur-short) var(--ease-out); }
 .work-item a:hover h3 { color: var(--color-link); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
 .work-item a:active h3 { opacity: 0.8; }
@@ -157,6 +159,7 @@ a:hover { color: var(--color-link); }
 }
 @media (max-width: 40rem) {
   .work, .trio, .steps { grid-template-columns: minmax(0, 1fr); }
+  .work-item--wide figure { aspect-ratio: 3 / 2; }
   .masthead .container { padding-block: var(--space-xs); }
   .nav { gap: 0 var(--space-md); }
 }

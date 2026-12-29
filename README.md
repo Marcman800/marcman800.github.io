@@ -12,9 +12,11 @@ catalogues.html       Case study — lighting catalogues
 fancam.html           Case study — Fancam
 campaigns.html        Lighting brand campaigns
 earlier-work.html     Illustration & 3D: Methuselah, robots, poster, church
+datasheets.html       Sample product data sheets (invented brand)
 lab.html              Tools I build
 assets/css/style.css  All styles
 assets/img/           Images (WebP) and animated loaders (GIF)
+assets/datasheets/    Data sheet PDFs
 assets/Marc-Appolis-CV.pdf
 ```
 
